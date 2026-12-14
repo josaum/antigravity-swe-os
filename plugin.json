@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-swe-os",
+  "author": {
+    "name": "Dionisio Chiuratto Agourakis",
+    "url": "https://github.com/josaum"
+  },
+  "homepage": "https://github.com/josaum/antigravity-swe-os",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/josaum/antigravity-swe-os"
+  }
+}
